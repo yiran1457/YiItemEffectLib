@@ -1,0 +1,44 @@
+{
+    "key": "test2",
+    "category": "bone",
+    "primary": 5,
+    "secondary": 1.9,
+    "tertiary": 4.5,
+    "durability": 120,
+    "integrityCost": 1,
+    "integrityGain": 5,
+    "magicCapacity": 108,
+    "toolLevel": "minecraft:stone",
+    "toolEfficiency": 4.5,
+    "tints": {
+        "glyph": "bone_glyph",
+        "texture": "bone"
+    },
+    "textures": [
+        "bone",
+        "crude"
+    ],
+    "effects": {
+        "yi:miner_blessing": [50,0],
+        "yi:exp_dig": 2,
+        "yi:sneak_strike": 50,
+        "yi:combo": [10,10],
+        "yi:harmony": [100,20],
+        "yi:insight": 100,
+        "yi:luck_dig": 450,
+        "yi:auto_smelting": 1,
+        "yi:tetanus": 50,
+        "yi:first_strike": 100,
+        "yi:magic_dig": 5,
+        "yi:devil": 1
+    },
+    "attributes": {
+        "*generic.attack_damage": 0.1
+    },
+    "material": {
+        "items": [ "minecraft:husk_spawn_egg" ]
+    },
+    "requiredTools": {
+        "hammer_dig": "minecraft:wood"
+    }
+}
